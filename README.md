@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:212225040008
-# Name:ABDUL RAHMAN A R
-# Date:28/08/2026
+# Reg No:212225040093
+# Name:Ghavaskar VR
+# Date:12/11/2026
 
 
 # AIM:
